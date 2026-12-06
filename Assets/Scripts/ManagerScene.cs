@@ -21,6 +21,8 @@ public class ManagerScene : MonoBehaviour
     PlayerFear PF;
 
     public GameObject ControlsMenu;
+    public GameObject PauseMenu;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -30,6 +32,10 @@ public class ManagerScene : MonoBehaviour
         if(sceneName == "MainMenu")
         {
         ControlsMenu.gameObject.SetActive(false);
+        }
+        if(sceneName == "LevelOne" ||sceneName == "LevelTwo" ||sceneName == "LevelThree")
+        {
+        PauseMenu.gameObject.SetActive(false);
         }
 
 
@@ -112,5 +118,17 @@ public class ManagerScene : MonoBehaviour
     public void OpenControls()
     {
         ControlsMenu.gameObject.SetActive(true);
-    } 
+    }
+    public void OpenPauseMenu()
+    {
+        PauseMenu.gameObject.SetActive(true);
+        PI.canMove = false;
+        PI.PauseMeter = true;
+    }
+    public void ExitPauseMenu()
+    {
+        PauseMenu.gameObject.SetActive(false);
+        PI.canMove = true;
+        PI.PauseMeter = false;
+    }
 }

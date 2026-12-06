@@ -24,6 +24,7 @@ public class PlayerInput : MonoBehaviour
     [Header("------------Fear Meter------------")]
     public float FearMeter_DepletionRate = 5f;
     public float FearMeter_HealingRate = 5f;
+    public bool PauseMeter = false;
 
     [Header("------------coding stuff idk------------")]
     public bool canMove = true;
@@ -66,13 +67,16 @@ public class PlayerInput : MonoBehaviour
     {
         if(PF.DarkLevel)
         {
-            if(touchingLight)
+            if(!PauseMeter)
             {
-            PF.TakeDamage(-FearMeter_HealingRate * Time.deltaTime);
-            }
-            else
-            {
-            PF.TakeDamage(FearMeter_DepletionRate * Time.deltaTime);
+                if(touchingLight)
+                {
+                PF.TakeDamage(-FearMeter_HealingRate * Time.deltaTime);
+                }
+                else
+                {
+                PF.TakeDamage(FearMeter_DepletionRate * Time.deltaTime);
+                }
             }
         }
 
@@ -204,14 +208,14 @@ public class PlayerInput : MonoBehaviour
             speedBoost = true;
             anim.SetBool("isRunning",true);
         }
-          if(col.gameObject.CompareTag("Spike"))
-        {
-            if(!isCrouching)
-            {
-            PF.TakeDamage(5);
-            }
+         // if(col.gameObject.CompareTag("Spike"))
+        //{
+        //    if(!isCrouching)
+        //    {
+       //    PF.TakeDamage(5);
+       //     }
             //isGrounded = true;
-        }
+       // }
         if(col.gameObject.CompareTag("Future"))
         {
             GM.GameOver();

@@ -10,7 +10,6 @@ public class PlayerFear : MonoBehaviour //GameManager (I'm scared to rename the 
     public float maxFear = 100f;
     public float currentFear;
     float currentOpacity;
-    
     public string sceneName;
 
 
@@ -37,7 +36,7 @@ public class PlayerFear : MonoBehaviour //GameManager (I'm scared to rename the 
     {
         currentFear += damage;
         currentFear = Mathf.Clamp(currentFear, 0, maxFear);
-        UpdateFearUI();        
+        UpdateFearUI();      
     }
 
     void UpdateFearUI()
