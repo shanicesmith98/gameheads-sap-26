@@ -1593,7 +1593,7 @@ PrefabInstance:
     - target: {fileID: 2600387525295603338, guid: 04aeb7deea704490297b6095021c9e0a, type: 3}
       propertyPath: PauseMenu
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 780692105}
     - target: {fileID: 3481066296442233084, guid: 04aeb7deea704490297b6095021c9e0a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 129.83638
@@ -2463,6 +2463,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0764578114f1c4737bb5bb222ac8887a, type: 3}
+--- !u!1 &780692105 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5968714062103718926, guid: 78a4a8a07d2c146e18f72f48514bc507, type: 3}
+  m_PrefabInstance: {fileID: 1111195281}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &784067529
 PrefabInstance:
   m_ObjectHideFlags: 0

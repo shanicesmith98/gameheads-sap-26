@@ -132,7 +132,6 @@ public class PlayerInput : MonoBehaviour
         {
             Debug.Log("Going Left!!");
             SP.flipX = false;
-            anim.SetBool("isLanding", false);
             anim.SetBool("isWalking",true);
             AP.StartWalking();
         }
@@ -142,7 +141,6 @@ public class PlayerInput : MonoBehaviour
             Debug.Log("Going Right!!");
             anim.SetBool("isWalking",true);
             AP.StartWalking();
-            anim.SetBool("isLanding", false);
 
         }
         else if(moveInput == 0)
