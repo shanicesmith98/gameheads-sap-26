@@ -132,6 +132,7 @@ public class PlayerInput : MonoBehaviour
         {
             Debug.Log("Going Left!!");
             SP.flipX = false;
+            anim.SetBool("isLanding", false);
             anim.SetBool("isWalking",true);
             AP.StartWalking();
         }
@@ -141,6 +142,8 @@ public class PlayerInput : MonoBehaviour
             Debug.Log("Going Right!!");
             anim.SetBool("isWalking",true);
             AP.StartWalking();
+            anim.SetBool("isLanding", false);
+
         }
         else if(moveInput == 0)
         {
@@ -201,6 +204,7 @@ public class PlayerInput : MonoBehaviour
         if(col.gameObject.CompareTag("Ground"))
         {
             anim.SetBool("isJumping",false);
+            anim.SetBool("isLanding", true);
             AP.Landing();
         }
          if(col.gameObject.CompareTag("Slope"))
