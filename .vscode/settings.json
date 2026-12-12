@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "TestClone.slnx"
+    "dotnet.defaultSolution": "gameheads-sap-26.slnx"
 }
